@@ -56,4 +56,3 @@
 | Data | MySQL, Redis |
 | Test | JUnit5, Testcontainers |
 | Infra | Docker, Docker Compose |
-| Etc | React (Flowork 프론트), Python (FastAPI) |
