@@ -1,6 +1,6 @@
 # Java / Spring 백엔드 개발자를 준비하고 있습니다
 
-컴퓨터공학 전공 · 2027년 2월 졸업 예정
+컴퓨터공학 전공 · 2027년 2월 졸업 예정 · 병역필(만기 전역)
 
 문제를 **재현하고, 수치로 확인하고, 고치고, 한계까지 기록**하는 방식으로 일합니다.
 화면에는 보이지 않지만 틀리면 곤란한 곳(동시성, 정합성, 성능)을 만드는 일에 끌립니다.
@@ -19,7 +19,7 @@
 
 ### [Flowork](https://github.com/jsy-codes/flowork)
 채팅, Task, 활동 기록을 하나로 묶어 팀원별 기여를 자동으로 집계하는 협업 플랫폼
-`Java 17` `Spring Boot` `STOMP/SockJS` `JWT` `JPA` `MySQL` `Redis` `React`
+`Java 17` `Spring Boot` `STOMP/SockJS` `JWT` `JPA` `MySQL` `Redis`
 
 - 기여 집계를 **채팅방 단위**로 분리하고, 멤버 수와 무관하게 `GROUP BY` 한 번으로 계산합니다.
 - 되돌릴 수 있는 지표(완료 Task 수)는 로그가 아니라 **현재 상태 기준**으로 계산합니다.
